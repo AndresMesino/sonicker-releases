@@ -1,44 +1,44 @@
 ---
-title: PolÃ­tica de privacidad de Sonicker
+title: Política de privacidad de Sonicker
 ---
 
-# PolÃ­tica de privacidad de Sonicker
+# Política de privacidad de Sonicker
 
-*Ãšltima actualizaciÃ³n: 3 de diciembre de 2026*
+*Última actualización: 3 de diciembre de 2026*
 
-Sonicker es una app para crear stickers de WhatsApp con sonido a partir de videos, fotos o enlaces. Esta polÃ­tica explica quÃ© datos usa y por quÃ©.
+Sonicker es una app para crear stickers de WhatsApp con sonido a partir de videos, fotos o enlaces. Esta política explica qué datos usa y por qué.
 
 ## Lo que se procesa en tu celular
-- **Videos, fotos y audios** que eliges: se recortan y convierten en stickers dentro de tu celular. No se suben a ningÃºn servidor de Sonicker.
+- **Videos, fotos y audios** que eliges: se recortan y convierten en stickers dentro de tu celular. No se suben a ningún servidor de Sonicker.
 - **Tus stickers y bibliotecas** se guardan solo en tu celular. Si desinstalas la app, se borran.
 
-## VinculaciÃ³n con WhatsApp
-Para enviarte stickers con sonido, Sonicker se vincula a tu cuenta de WhatsApp como un dispositivo mÃ¡s (igual que WhatsApp Web), con el cÃ³digo que tÃº escribes en WhatsApp.
-- Las llaves de esa sesiÃ³n se guardan **solo en tu celular**, cifradas por el protocolo de WhatsApp. Sonicker no tiene servidores que las reciban.
-- La app solo envÃ­a los stickers que tÃº eliges a tu propio chat (Â«TÃºÂ»). No lee tus chats, contactos ni mensajes.
-- Puedes cerrar la vinculaciÃ³n cuando quieras en WhatsApp â€º Dispositivos vinculados.
-- Tu nÃºmero de telÃ©fono solo se usa para pedir el cÃ³digo de vinculaciÃ³n a WhatsApp; Sonicker no lo guarda ni lo envÃ­a a nadie mÃ¡s.
+## Vinculación con WhatsApp
+Para enviarte stickers con sonido, Sonicker se vincula a tu cuenta de WhatsApp como un dispositivo más (igual que WhatsApp Web), con el código que tú escribes en WhatsApp.
+- Las llaves de esa sesión se guardan **solo en tu celular**, cifradas por el protocolo de WhatsApp. Sonicker no tiene servidores que las reciban.
+- La app solo envía los stickers que tú eliges a tu propio chat («Tú»). No lee tus chats, contactos ni mensajes.
+- Puedes cerrar la vinculación cuando quieras en WhatsApp › Dispositivos vinculados.
+- Tu número de teléfono solo se usa para pedir el código de vinculación a WhatsApp; Sonicker no lo guarda ni lo envía a nadie más.
 
-Sonicker no estÃ¡ afiliada ni respaldada por WhatsApp ni Meta.
+Sonicker no está afiliada ni respaldada por WhatsApp ni Meta.
 
 ## Enlaces
 Cuando pegas un enlace, la app descarga ese video directamente desde el sitio original a tu celular. Usa solo contenido que tengas derecho a usar.
 
 ## Reportes de errores
-Si lo permites (ConfiguraciÃ³n â€º Reportes de errores, activado por defecto), cuando algo falla se envÃ­a un reporte a **Firebase Crashlytics** (Google) con:
-- el error tÃ©cnico y en quÃ© parte de la app ocurriÃ³;
-- el modelo del celular, la versiÃ³n de Android y la versiÃ³n de la app;
-- un identificador de instalaciÃ³n aleatorio;
-- si fallÃ³ la descarga de un enlace, ese enlace y el sitio;
-- si fallÃ³ la vinculaciÃ³n, solo el indicativo del paÃ­s (nunca el nÃºmero completo).
+Si lo permites (Configuración › Reportes de errores, activado por defecto), cuando algo falla se envía un reporte a **Firebase Crashlytics** (Google) con:
+- el error técnico y en qué parte de la app ocurrió;
+- el modelo del celular, la versión de Android y la versión de la app;
+- un identificador de instalación aleatorio;
+- si falló la descarga de un enlace, ese enlace y el sitio;
+- si falló la vinculación, solo el indicativo del país (nunca el número completo).
 
-Nunca se envÃ­an tus stickers, tus videos, tus mensajes ni tu nÃºmero. Estos reportes se usan solo para corregir fallos y Firebase los conserva por un tiempo limitado (90 dÃ­as). Puedes desactivarlos en cualquier momento. MÃ¡s informaciÃ³n: [privacidad de Firebase](https://firebase.google.com/support/privacy).
+Nunca se envían tus stickers, tus videos, tus mensajes ni tu número. Estos reportes se usan solo para corregir fallos y Firebase los conserva por un tiempo limitado (90 días). Puedes desactivarlos en cualquier momento. Más información: [privacidad de Firebase](https://firebase.google.com/support/privacy).
 
 ## Actualizaciones
-La versiÃ³n de Google Play se actualiza mediante Google Play. La versiÃ³n descargada desde GitHub consulta GitHub para saber si hay una versiÃ³n nueva.
+La versión de Google Play se actualiza mediante Google Play. La versión descargada desde GitHub consulta GitHub para saber si hay una versión nueva.
 
-## NiÃ±os
-Sonicker no estÃ¡ dirigida a menores de 13 aÃ±os.
+## Niños
+Sonicker no está dirigida a menores de 13 años.
 
 ## Cambios y contacto
-Si esta polÃ­tica cambia, se actualizarÃ¡ esta pÃ¡gina con la nueva fecha. Para preguntas o solicitudes, abre un reporte en [github.com/AndresMesino/sonicker-releases/issues](https://github.com/AndresMesino/sonicker-releases/issues).
+Si esta política cambia, se actualizará esta página con la nueva fecha. Para preguntas o solicitudes, abre un reporte en [github.com/AndresMesino/sonicker-releases/issues](https://github.com/AndresMesino/sonicker-releases/issues).
