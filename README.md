@@ -6,7 +6,13 @@
 Stickers de WhatsApp **con sonido**, creados desde un video o una foto en tu celular Android.
 Desarrollado por Andrés Mesino.
 
-## Descargar
+## 🎉 Ya está en Google Play
+
+**[▶ Instalar Sonicker desde Google Play](https://play.google.com/store/apps/details?id=com.andresmesino.stickerstudio)** — es la versión oficial y la recomendada: se instala y se actualiza sola.
+
+¿Tienes la versión de GitHub? Desinstálala antes de instalar la de Google Play. Los stickers guardados en su Biblioteca no pasan a la nueva: los que quieras conservar, envíalos a un chat o añádelos a favoritos en WhatsApp.
+
+## Descargar el APK
 
 **[⬇ Descargar Sonicker](https://github.com/AndresMesino/sonicker-releases/releases/latest/download/Sonicker.apk)** — siempre la última versión.
 
@@ -17,12 +23,14 @@ La app también te avisa al abrirla cuando hay una versión nueva.
 ## Qué hace
 
 - Recorta con precisión un video (o usa una foto) y elige el sonido: el del video, otro audio o ninguno.
-- **Con sonido:** vincula tu WhatsApp como un dispositivo más (igual que WhatsApp Web) y la app te envía el sticker a tu chat «Tú»; guárdalo en favoritos y úsalo en cualquier chat.
-- **Paquetes:** añade tus bibliotecas a WhatsApp sin vincular nada (por ahora sin sonido: WhatsApp aún no lo permite en paquetes de otras apps).
+- **Quita el fondo** de tus fotos automáticamente o recórtalas a mano.
+- **Paquetes con sonido, sin vincular nada:** abre una biblioteca con al menos 3 stickers y toca «Añadir a WhatsApp». Necesitas WhatsApp 2.26.48.10 o más reciente; en WhatsApp Business, si tu versión aún no admite sonido, se añaden sin él.
+- **Organiza tus stickers** en bibliotecas y elimina varios a la vez.
+- **Sticker suelto (opcional):** vincula tu WhatsApp como un dispositivo más (igual que WhatsApp Web) y la app te lo envía a tu chat «Tú»; guárdalo en favoritos y úsalo en cualquier chat.
 
 ## Privacidad
 
-Todo se procesa en tu celular. La vinculación solo se usa para enviarte stickers a tu propio chat y puedes cerrarla cuando quieras en WhatsApp › Dispositivos vinculados.
+Todo se procesa en tu celular. La vinculación es opcional, solo se usa para enviarte stickers a tu propio chat y puedes cerrarla cuando quieras en WhatsApp › Dispositivos vinculados.
 Si lo permites (Configuración › Reportes de errores), cuando algo falla se envía un reporte a Firebase con el error, el modelo del celular y, si falló un link, ese link. Nunca tus stickers, tus mensajes ni tu número.
 La vinculación usa una conexión no oficial de WhatsApp: úsala de forma personal y moderada.
 
